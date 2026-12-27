@@ -85,7 +85,7 @@ android {
     // __emutls_get_address, and minSdk also sets ANDROID_PLATFORM, which the
     // glib cross build reads (#427). The owner confirmed no pre-13 handheld
     // has the hardware to run this emulator, so the floor can move freely.
-    minSdk = 33
+    minSdk = 29
     targetSdk = 36
 
     versionCode = 10
