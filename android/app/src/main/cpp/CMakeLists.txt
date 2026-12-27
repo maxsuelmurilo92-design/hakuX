@@ -9,7 +9,7 @@ set(CMAKE_OBJECT_PATH_MAX 180)
 # a runtime-dispatched __aarch64_* helper. Every supported SoC (SD 865 and up)
 # is ARMv8.2. Set before any target, fetched ones included, and repeated in
 # the glib cross file below (#427).
-set(XEMU_ARCH_FLAGS "-march=armv8.2-a")
+set(XEMU_ARCH_FLAGS "-march=armv8-a")
 add_compile_options(${XEMU_ARCH_FLAGS})
 
 include(FetchContent)
